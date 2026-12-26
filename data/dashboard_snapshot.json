@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:52:21.756201+00:00",
+ "generated_at": "2026-12-26T08:33:04.879221+00:00",
  "predicted_from": "2026-09-03T06:00:00+00:00",
  "data_source": "Hopsworks feature store",
  "city": "Ghotki",
@@ -3743,25 +3743,25 @@
  },
  "models": {
   "day1": {
-   "source": "registry v114",
+   "source": "registry v115",
    "type": "delta",
    "r2": 0.9311662316322327,
    "rmse": 16.606769404043114,
    "mae": 8.218056678771973
   },
   "day2": {
-   "source": "registry v114",
+   "source": "registry v115",
    "type": "absolute",
    "r2": 0.7148239612579346,
    "rmse": 33.924089848812635,
    "mae": 22.733684539794922
   },
   "day3": {
-   "source": "registry v114",
+   "source": "registry v115",
    "type": "absolute",
    "r2": 0.6111236810684204,
-   "rmse": 39.58535853508924,
-   "mae": 26.321557998657227
+   "rmse": 39.58536007695111,
+   "mae": 26.321561813354492
   }
  }
 }
