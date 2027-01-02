@@ -1,651 +1,559 @@
 {
- "generated_at": "2027-01-01T09:42:33.256039+00:00",
- "predicted_from": "2027-01-01T09:00:00+00:00",
+ "generated_at": "2027-01-02T09:18:08.345541+00:00",
+ "predicted_from": "2027-01-02T08:00:00+00:00",
  "data_source": "local CSV (ahead of store)",
  "city": "Ghotki",
  "current": {
-  "aqi": 174,
+  "aqi": 185,
   "category": "Unhealthy",
   "dominant_pollutant": "pm2_5",
-  "trend_6h": 3.0,
-  "temperature": 22.6,
-  "humidity": 20,
-  "wind_speed": 6.9,
-  "wind_deg": 33,
+  "trend_6h": 2.0,
+  "temperature": 18.6,
+  "humidity": 34,
+  "wind_speed": 2.6,
+  "wind_deg": 344,
   "pollutants": {
-   "pm2_5": 89.2,
-   "pm10": 238.6,
-   "no2": 2.1,
-   "o3": 126.2,
-   "co": 362.4,
-   "so2": 6.9
+   "pm2_5": 114.9,
+   "pm10": 325.1,
+   "no2": 1.8,
+   "o3": 103.7,
+   "co": 515.3,
+   "so2": 1.4
   }
  },
  "forecast": [
   {
-   "timestamp": "2027-01-01T10:00:00+00:00",
+   "timestamp": "2027-01-02T09:00:00+00:00",
    "hours_ahead": 1,
    "day": 1,
-   "aqi": 179,
+   "aqi": 186,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-01T11:00:00+00:00",
+   "timestamp": "2027-01-02T10:00:00+00:00",
    "hours_ahead": 2,
-   "day": 1,
-   "aqi": 179,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-01T12:00:00+00:00",
-   "hours_ahead": 3,
-   "day": 1,
-   "aqi": 180,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-01T13:00:00+00:00",
-   "hours_ahead": 4,
-   "day": 1,
-   "aqi": 180,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-01T14:00:00+00:00",
-   "hours_ahead": 5,
-   "day": 1,
-   "aqi": 180,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-01T15:00:00+00:00",
-   "hours_ahead": 6,
-   "day": 1,
-   "aqi": 183,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-01T16:00:00+00:00",
-   "hours_ahead": 7,
-   "day": 1,
-   "aqi": 183,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-01T17:00:00+00:00",
-   "hours_ahead": 8,
    "day": 1,
    "aqi": 187,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-01T18:00:00+00:00",
-   "hours_ahead": 9,
+   "timestamp": "2027-01-02T11:00:00+00:00",
+   "hours_ahead": 3,
    "day": 1,
    "aqi": 188,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-01T19:00:00+00:00",
+   "timestamp": "2027-01-02T12:00:00+00:00",
+   "hours_ahead": 4,
+   "day": 1,
+   "aqi": 188,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-02T13:00:00+00:00",
+   "hours_ahead": 5,
+   "day": 1,
+   "aqi": 189,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-02T14:00:00+00:00",
+   "hours_ahead": 6,
+   "day": 1,
+   "aqi": 190,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-02T15:00:00+00:00",
+   "hours_ahead": 7,
+   "day": 1,
+   "aqi": 190,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-02T16:00:00+00:00",
+   "hours_ahead": 8,
+   "day": 1,
+   "aqi": 190,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-02T17:00:00+00:00",
+   "hours_ahead": 9,
+   "day": 1,
+   "aqi": 189,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-02T18:00:00+00:00",
    "hours_ahead": 10,
    "day": 1,
    "aqi": 189,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-01T20:00:00+00:00",
+   "timestamp": "2027-01-02T19:00:00+00:00",
    "hours_ahead": 11,
    "day": 1,
    "aqi": 189,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-01T21:00:00+00:00",
+   "timestamp": "2027-01-02T20:00:00+00:00",
    "hours_ahead": 12,
-   "day": 1,
-   "aqi": 190,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-01T22:00:00+00:00",
-   "hours_ahead": 13,
-   "day": 1,
-   "aqi": 190,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-01T23:00:00+00:00",
-   "hours_ahead": 14,
-   "day": 1,
-   "aqi": 190,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T00:00:00+00:00",
-   "hours_ahead": 15,
    "day": 1,
    "aqi": 189,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-02T01:00:00+00:00",
+   "timestamp": "2027-01-02T21:00:00+00:00",
+   "hours_ahead": 13,
+   "day": 1,
+   "aqi": 191,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-02T22:00:00+00:00",
+   "hours_ahead": 14,
+   "day": 1,
+   "aqi": 191,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-02T23:00:00+00:00",
+   "hours_ahead": 15,
+   "day": 1,
+   "aqi": 190,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-03T00:00:00+00:00",
    "hours_ahead": 16,
    "day": 1,
    "aqi": 189,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-02T02:00:00+00:00",
+   "timestamp": "2027-01-03T01:00:00+00:00",
    "hours_ahead": 17,
-   "day": 1,
-   "aqi": 189,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T03:00:00+00:00",
-   "hours_ahead": 18,
    "day": 1,
    "aqi": 188,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-02T04:00:00+00:00",
+   "timestamp": "2027-01-03T02:00:00+00:00",
+   "hours_ahead": 18,
+   "day": 1,
+   "aqi": 189,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-03T03:00:00+00:00",
    "hours_ahead": 19,
    "day": 1,
    "aqi": 188,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-02T05:00:00+00:00",
+   "timestamp": "2027-01-03T04:00:00+00:00",
    "hours_ahead": 20,
    "day": 1,
    "aqi": 187,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-02T06:00:00+00:00",
+   "timestamp": "2027-01-03T05:00:00+00:00",
    "hours_ahead": 21,
    "day": 1,
-   "aqi": 188,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T07:00:00+00:00",
-   "hours_ahead": 22,
-   "day": 1,
-   "aqi": 189,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T08:00:00+00:00",
-   "hours_ahead": 23,
-   "day": 1,
-   "aqi": 189,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T09:00:00+00:00",
-   "hours_ahead": 24,
-   "day": 1,
-   "aqi": 188,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T10:00:00+00:00",
-   "hours_ahead": 25,
-   "day": 2,
-   "aqi": 195,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T11:00:00+00:00",
-   "hours_ahead": 26,
-   "day": 2,
-   "aqi": 195,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T12:00:00+00:00",
-   "hours_ahead": 27,
-   "day": 2,
-   "aqi": 195,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T13:00:00+00:00",
-   "hours_ahead": 28,
-   "day": 2,
-   "aqi": 194,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T14:00:00+00:00",
-   "hours_ahead": 29,
-   "day": 2,
-   "aqi": 194,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T15:00:00+00:00",
-   "hours_ahead": 30,
-   "day": 2,
-   "aqi": 194,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T16:00:00+00:00",
-   "hours_ahead": 31,
-   "day": 2,
-   "aqi": 193,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T17:00:00+00:00",
-   "hours_ahead": 32,
-   "day": 2,
-   "aqi": 193,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T18:00:00+00:00",
-   "hours_ahead": 33,
-   "day": 2,
-   "aqi": 192,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T19:00:00+00:00",
-   "hours_ahead": 34,
-   "day": 2,
-   "aqi": 192,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T20:00:00+00:00",
-   "hours_ahead": 35,
-   "day": 2,
-   "aqi": 192,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T21:00:00+00:00",
-   "hours_ahead": 36,
-   "day": 2,
-   "aqi": 191,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T22:00:00+00:00",
-   "hours_ahead": 37,
-   "day": 2,
-   "aqi": 191,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-02T23:00:00+00:00",
-   "hours_ahead": 38,
-   "day": 2,
-   "aqi": 191,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-03T00:00:00+00:00",
-   "hours_ahead": 39,
-   "day": 2,
-   "aqi": 190,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-03T01:00:00+00:00",
-   "hours_ahead": 40,
-   "day": 2,
-   "aqi": 190,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-03T02:00:00+00:00",
-   "hours_ahead": 41,
-   "day": 2,
-   "aqi": 189,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-03T03:00:00+00:00",
-   "hours_ahead": 42,
-   "day": 2,
-   "aqi": 189,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-03T04:00:00+00:00",
-   "hours_ahead": 43,
-   "day": 2,
-   "aqi": 189,
-   "category": "Unhealthy"
-  },
-  {
-   "timestamp": "2027-01-03T05:00:00+00:00",
-   "hours_ahead": 44,
-   "day": 2,
-   "aqi": 188,
+   "aqi": 186,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T06:00:00+00:00",
-   "hours_ahead": 45,
-   "day": 2,
-   "aqi": 188,
+   "hours_ahead": 22,
+   "day": 1,
+   "aqi": 185,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T07:00:00+00:00",
-   "hours_ahead": 46,
-   "day": 2,
-   "aqi": 188,
+   "hours_ahead": 23,
+   "day": 1,
+   "aqi": 183,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T08:00:00+00:00",
-   "hours_ahead": 47,
-   "day": 2,
-   "aqi": 187,
+   "hours_ahead": 24,
+   "day": 1,
+   "aqi": 182,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T09:00:00+00:00",
-   "hours_ahead": 48,
+   "hours_ahead": 25,
    "day": 2,
    "aqi": 187,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T10:00:00+00:00",
-   "hours_ahead": 49,
-   "day": 3,
-   "aqi": 181,
+   "hours_ahead": 26,
+   "day": 2,
+   "aqi": 187,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T11:00:00+00:00",
-   "hours_ahead": 50,
-   "day": 3,
-   "aqi": 181,
+   "hours_ahead": 27,
+   "day": 2,
+   "aqi": 186,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T12:00:00+00:00",
-   "hours_ahead": 51,
-   "day": 3,
-   "aqi": 181,
+   "hours_ahead": 28,
+   "day": 2,
+   "aqi": 186,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T13:00:00+00:00",
-   "hours_ahead": 52,
-   "day": 3,
-   "aqi": 181,
+   "hours_ahead": 29,
+   "day": 2,
+   "aqi": 185,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T14:00:00+00:00",
-   "hours_ahead": 53,
-   "day": 3,
-   "aqi": 181,
+   "hours_ahead": 30,
+   "day": 2,
+   "aqi": 185,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T15:00:00+00:00",
-   "hours_ahead": 54,
-   "day": 3,
-   "aqi": 180,
+   "hours_ahead": 31,
+   "day": 2,
+   "aqi": 185,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T16:00:00+00:00",
-   "hours_ahead": 55,
-   "day": 3,
-   "aqi": 180,
+   "hours_ahead": 32,
+   "day": 2,
+   "aqi": 184,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T17:00:00+00:00",
-   "hours_ahead": 56,
-   "day": 3,
-   "aqi": 180,
+   "hours_ahead": 33,
+   "day": 2,
+   "aqi": 184,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T18:00:00+00:00",
-   "hours_ahead": 57,
-   "day": 3,
-   "aqi": 180,
+   "hours_ahead": 34,
+   "day": 2,
+   "aqi": 183,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T19:00:00+00:00",
-   "hours_ahead": 58,
-   "day": 3,
-   "aqi": 180,
+   "hours_ahead": 35,
+   "day": 2,
+   "aqi": 183,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T20:00:00+00:00",
-   "hours_ahead": 59,
-   "day": 3,
-   "aqi": 180,
+   "hours_ahead": 36,
+   "day": 2,
+   "aqi": 182,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T21:00:00+00:00",
-   "hours_ahead": 60,
-   "day": 3,
-   "aqi": 179,
+   "hours_ahead": 37,
+   "day": 2,
+   "aqi": 182,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T22:00:00+00:00",
-   "hours_ahead": 61,
-   "day": 3,
-   "aqi": 179,
+   "hours_ahead": 38,
+   "day": 2,
+   "aqi": 181,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-03T23:00:00+00:00",
-   "hours_ahead": 62,
-   "day": 3,
-   "aqi": 179,
+   "hours_ahead": 39,
+   "day": 2,
+   "aqi": 181,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T00:00:00+00:00",
-   "hours_ahead": 63,
-   "day": 3,
-   "aqi": 179,
+   "hours_ahead": 40,
+   "day": 2,
+   "aqi": 180,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T01:00:00+00:00",
-   "hours_ahead": 64,
-   "day": 3,
-   "aqi": 179,
+   "hours_ahead": 41,
+   "day": 2,
+   "aqi": 180,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T02:00:00+00:00",
-   "hours_ahead": 65,
-   "day": 3,
-   "aqi": 178,
+   "hours_ahead": 42,
+   "day": 2,
+   "aqi": 179,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T03:00:00+00:00",
-   "hours_ahead": 66,
-   "day": 3,
-   "aqi": 178,
+   "hours_ahead": 43,
+   "day": 2,
+   "aqi": 179,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T04:00:00+00:00",
-   "hours_ahead": 67,
-   "day": 3,
+   "hours_ahead": 44,
+   "day": 2,
    "aqi": 178,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T05:00:00+00:00",
-   "hours_ahead": 68,
-   "day": 3,
+   "hours_ahead": 45,
+   "day": 2,
    "aqi": 178,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T06:00:00+00:00",
-   "hours_ahead": 69,
-   "day": 3,
-   "aqi": 178,
+   "hours_ahead": 46,
+   "day": 2,
+   "aqi": 177,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T07:00:00+00:00",
-   "hours_ahead": 70,
-   "day": 3,
-   "aqi": 178,
+   "hours_ahead": 47,
+   "day": 2,
+   "aqi": 177,
    "category": "Unhealthy"
   },
   {
    "timestamp": "2027-01-04T08:00:00+00:00",
-   "hours_ahead": 71,
+   "hours_ahead": 48,
+   "day": 2,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T09:00:00+00:00",
+   "hours_ahead": 49,
    "day": 3,
    "aqi": 177,
    "category": "Unhealthy"
   },
   {
-   "timestamp": "2027-01-04T09:00:00+00:00",
-   "hours_ahead": 72,
+   "timestamp": "2027-01-04T10:00:00+00:00",
+   "hours_ahead": 50,
    "day": 3,
    "aqi": 177,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T11:00:00+00:00",
+   "hours_ahead": 51,
+   "day": 3,
+   "aqi": 177,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T12:00:00+00:00",
+   "hours_ahead": 52,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T13:00:00+00:00",
+   "hours_ahead": 53,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T14:00:00+00:00",
+   "hours_ahead": 54,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T15:00:00+00:00",
+   "hours_ahead": 55,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T16:00:00+00:00",
+   "hours_ahead": 56,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T17:00:00+00:00",
+   "hours_ahead": 57,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T18:00:00+00:00",
+   "hours_ahead": 58,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T19:00:00+00:00",
+   "hours_ahead": 59,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T20:00:00+00:00",
+   "hours_ahead": 60,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T21:00:00+00:00",
+   "hours_ahead": 61,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T22:00:00+00:00",
+   "hours_ahead": 62,
+   "day": 3,
+   "aqi": 176,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-04T23:00:00+00:00",
+   "hours_ahead": 63,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T00:00:00+00:00",
+   "hours_ahead": 64,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T01:00:00+00:00",
+   "hours_ahead": 65,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T02:00:00+00:00",
+   "hours_ahead": 66,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T03:00:00+00:00",
+   "hours_ahead": 67,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T04:00:00+00:00",
+   "hours_ahead": 68,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T05:00:00+00:00",
+   "hours_ahead": 69,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T06:00:00+00:00",
+   "hours_ahead": 70,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T07:00:00+00:00",
+   "hours_ahead": 71,
+   "day": 3,
+   "aqi": 175,
+   "category": "Unhealthy"
+  },
+  {
+   "timestamp": "2027-01-05T08:00:00+00:00",
+   "hours_ahead": 72,
+   "day": 3,
+   "aqi": 175,
    "category": "Unhealthy"
   }
  ],
  "daily": [
   {
    "day": 1,
-   "date": "2027-01-01",
-   "mean_aqi": 186,
-   "min_aqi": 179,
-   "max_aqi": 190,
+   "date": "2027-01-02",
+   "mean_aqi": 188,
+   "min_aqi": 182,
+   "max_aqi": 191,
    "category": "Unhealthy"
   },
   {
    "day": 2,
-   "date": "2027-01-02",
-   "mean_aqi": 191,
-   "min_aqi": 187,
-   "max_aqi": 195,
+   "date": "2027-01-03",
+   "mean_aqi": 182,
+   "min_aqi": 176,
+   "max_aqi": 187,
    "category": "Unhealthy"
   },
   {
    "day": 3,
-   "date": "2027-01-03",
-   "mean_aqi": 179,
-   "min_aqi": 177,
-   "max_aqi": 181,
+   "date": "2027-01-04",
+   "mean_aqi": 176,
+   "min_aqi": 175,
+   "max_aqi": 177,
    "category": "Unhealthy"
   }
  ],
  "history": [
-  {
-   "timestamp": "2026-12-02T09:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-02T10:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-02T11:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-02T12:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-02T13:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-02T14:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-02T15:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-02T16:00:00+00:00",
-   "aqi": 203
-  },
-  {
-   "timestamp": "2026-12-02T17:00:00+00:00",
-   "aqi": 203
-  },
-  {
-   "timestamp": "2026-12-02T18:00:00+00:00",
-   "aqi": 203
-  },
-  {
-   "timestamp": "2026-12-02T19:00:00+00:00",
-   "aqi": 203
-  },
-  {
-   "timestamp": "2026-12-02T20:00:00+00:00",
-   "aqi": 202
-  },
-  {
-   "timestamp": "2026-12-02T21:00:00+00:00",
-   "aqi": 202
-  },
-  {
-   "timestamp": "2026-12-02T22:00:00+00:00",
-   "aqi": 202
-  },
-  {
-   "timestamp": "2026-12-02T23:00:00+00:00",
-   "aqi": 203
-  },
-  {
-   "timestamp": "2026-12-03T00:00:00+00:00",
-   "aqi": 203
-  },
-  {
-   "timestamp": "2026-12-03T01:00:00+00:00",
-   "aqi": 203
-  },
-  {
-   "timestamp": "2026-12-03T02:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-03T03:00:00+00:00",
-   "aqi": 204
-  },
-  {
-   "timestamp": "2026-12-03T04:00:00+00:00",
-   "aqi": 205
-  },
-  {
-   "timestamp": "2026-12-03T05:00:00+00:00",
-   "aqi": 206
-  },
-  {
-   "timestamp": "2026-12-03T06:00:00+00:00",
-   "aqi": 206
-  },
-  {
-   "timestamp": "2026-12-03T07:00:00+00:00",
-   "aqi": 207
-  },
   {
    "timestamp": "2026-12-03T08:00:00+00:00",
    "aqi": 207
@@ -3116,171 +3024,171 @@
   },
   {
    "timestamp": "2026-12-29T01:00:00+00:00",
-   "aqi": 91
+   "aqi": 92
   },
   {
    "timestamp": "2026-12-29T02:00:00+00:00",
-   "aqi": 93
-  },
-  {
-   "timestamp": "2026-12-29T03:00:00+00:00",
    "aqi": 95
   },
   {
+   "timestamp": "2026-12-29T03:00:00+00:00",
+   "aqi": 98
+  },
+  {
    "timestamp": "2026-12-29T04:00:00+00:00",
-   "aqi": 97
+   "aqi": 102
   },
   {
    "timestamp": "2026-12-29T05:00:00+00:00",
-   "aqi": 99
+   "aqi": 107
   },
   {
    "timestamp": "2026-12-29T06:00:00+00:00",
-   "aqi": 103
+   "aqi": 112
   },
   {
    "timestamp": "2026-12-29T07:00:00+00:00",
-   "aqi": 108
+   "aqi": 118
   },
   {
    "timestamp": "2026-12-29T08:00:00+00:00",
-   "aqi": 114
-  },
-  {
-   "timestamp": "2026-12-29T09:00:00+00:00",
-   "aqi": 119
-  },
-  {
-   "timestamp": "2026-12-29T10:00:00+00:00",
    "aqi": 125
   },
   {
+   "timestamp": "2026-12-29T09:00:00+00:00",
+   "aqi": 132
+  },
+  {
+   "timestamp": "2026-12-29T10:00:00+00:00",
+   "aqi": 139
+  },
+  {
    "timestamp": "2026-12-29T11:00:00+00:00",
-   "aqi": 130
-  },
-  {
-   "timestamp": "2026-12-29T12:00:00+00:00",
-   "aqi": 135
-  },
-  {
-   "timestamp": "2026-12-29T13:00:00+00:00",
-   "aqi": 141
-  },
-  {
-   "timestamp": "2026-12-29T14:00:00+00:00",
    "aqi": 146
   },
   {
-   "timestamp": "2026-12-29T15:00:00+00:00",
-   "aqi": 151
-  },
-  {
-   "timestamp": "2026-12-29T16:00:00+00:00",
+   "timestamp": "2026-12-29T12:00:00+00:00",
    "aqi": 152
   },
   {
-   "timestamp": "2026-12-29T17:00:00+00:00",
+   "timestamp": "2026-12-29T13:00:00+00:00",
+   "aqi": 153
+  },
+  {
+   "timestamp": "2026-12-29T14:00:00+00:00",
    "aqi": 154
   },
   {
-   "timestamp": "2026-12-29T18:00:00+00:00",
-   "aqi": 155
-  },
-  {
-   "timestamp": "2026-12-29T19:00:00+00:00",
+   "timestamp": "2026-12-29T15:00:00+00:00",
    "aqi": 156
   },
   {
-   "timestamp": "2026-12-29T20:00:00+00:00",
+   "timestamp": "2026-12-29T16:00:00+00:00",
    "aqi": 157
   },
   {
-   "timestamp": "2026-12-29T21:00:00+00:00",
+   "timestamp": "2026-12-29T17:00:00+00:00",
    "aqi": 159
   },
   {
-   "timestamp": "2026-12-29T22:00:00+00:00",
+   "timestamp": "2026-12-29T18:00:00+00:00",
    "aqi": 160
   },
   {
-   "timestamp": "2026-12-29T23:00:00+00:00",
+   "timestamp": "2026-12-29T19:00:00+00:00",
    "aqi": 161
   },
   {
-   "timestamp": "2026-12-30T00:00:00+00:00",
-   "aqi": 162
+   "timestamp": "2026-12-29T20:00:00+00:00",
+   "aqi": 163
   },
   {
-   "timestamp": "2026-12-30T01:00:00+00:00",
+   "timestamp": "2026-12-29T21:00:00+00:00",
    "aqi": 164
   },
   {
-   "timestamp": "2026-12-30T02:00:00+00:00",
-   "aqi": 165
-  },
-  {
-   "timestamp": "2026-12-30T03:00:00+00:00",
+   "timestamp": "2026-12-29T22:00:00+00:00",
    "aqi": 166
   },
   {
-   "timestamp": "2026-12-30T04:00:00+00:00",
+   "timestamp": "2026-12-29T23:00:00+00:00",
    "aqi": 167
   },
   {
-   "timestamp": "2026-12-30T05:00:00+00:00",
+   "timestamp": "2026-12-30T00:00:00+00:00",
    "aqi": 168
+  },
+  {
+   "timestamp": "2026-12-30T01:00:00+00:00",
+   "aqi": 169
+  },
+  {
+   "timestamp": "2026-12-30T02:00:00+00:00",
+   "aqi": 170
+  },
+  {
+   "timestamp": "2026-12-30T03:00:00+00:00",
+   "aqi": 171
+  },
+  {
+   "timestamp": "2026-12-30T04:00:00+00:00",
+   "aqi": 172
+  },
+  {
+   "timestamp": "2026-12-30T05:00:00+00:00",
+   "aqi": 173
   },
   {
    "timestamp": "2026-12-30T06:00:00+00:00",
-   "aqi": 169
+   "aqi": 173
   },
   {
    "timestamp": "2026-12-30T07:00:00+00:00",
-   "aqi": 169
+   "aqi": 173
   },
   {
    "timestamp": "2026-12-30T08:00:00+00:00",
-   "aqi": 169
+   "aqi": 173
   },
   {
    "timestamp": "2026-12-30T09:00:00+00:00",
-   "aqi": 170
+   "aqi": 173
   },
   {
    "timestamp": "2026-12-30T10:00:00+00:00",
-   "aqi": 170
+   "aqi": 172
   },
   {
    "timestamp": "2026-12-30T11:00:00+00:00",
-   "aqi": 169
+   "aqi": 172
   },
   {
    "timestamp": "2026-12-30T12:00:00+00:00",
-   "aqi": 169
+   "aqi": 171
   },
   {
    "timestamp": "2026-12-30T13:00:00+00:00",
-   "aqi": 169
+   "aqi": 171
   },
   {
    "timestamp": "2026-12-30T14:00:00+00:00",
-   "aqi": 169
+   "aqi": 170
   },
   {
    "timestamp": "2026-12-30T15:00:00+00:00",
-   "aqi": 169
+   "aqi": 170
   },
   {
    "timestamp": "2026-12-30T16:00:00+00:00",
-   "aqi": 169
+   "aqi": 170
   },
   {
    "timestamp": "2026-12-30T17:00:00+00:00",
-   "aqi": 168
+   "aqi": 169
   },
   {
    "timestamp": "2026-12-30T18:00:00+00:00",
-   "aqi": 168
+   "aqi": 169
   },
   {
    "timestamp": "2026-12-30T19:00:00+00:00",
@@ -3292,7 +3200,7 @@
   },
   {
    "timestamp": "2026-12-30T21:00:00+00:00",
-   "aqi": 167
+   "aqi": 168
   },
   {
    "timestamp": "2026-12-30T22:00:00+00:00",
@@ -3424,7 +3332,7 @@
   },
   {
    "timestamp": "2027-01-01T06:00:00+00:00",
-   "aqi": 172
+   "aqi": 173
   },
   {
    "timestamp": "2027-01-01T07:00:00+00:00",
@@ -3437,133 +3345,202 @@
   {
    "timestamp": "2027-01-01T09:00:00+00:00",
    "aqi": 174
+  },
+  {
+   "timestamp": "2027-01-01T10:00:00+00:00",
+   "aqi": 174
+  },
+  {
+   "timestamp": "2027-01-01T11:00:00+00:00",
+   "aqi": 175
+  },
+  {
+   "timestamp": "2027-01-01T12:00:00+00:00",
+   "aqi": 175
+  },
+  {
+   "timestamp": "2027-01-01T13:00:00+00:00",
+   "aqi": 176
+  },
+  {
+   "timestamp": "2027-01-01T14:00:00+00:00",
+   "aqi": 177
+  },
+  {
+   "timestamp": "2027-01-01T15:00:00+00:00",
+   "aqi": 177
+  },
+  {
+   "timestamp": "2027-01-01T16:00:00+00:00",
+   "aqi": 178
+  },
+  {
+   "timestamp": "2027-01-01T17:00:00+00:00",
+   "aqi": 178
+  },
+  {
+   "timestamp": "2027-01-01T18:00:00+00:00",
+   "aqi": 179
+  },
+  {
+   "timestamp": "2027-01-01T19:00:00+00:00",
+   "aqi": 180
+  },
+  {
+   "timestamp": "2027-01-01T20:00:00+00:00",
+   "aqi": 180
+  },
+  {
+   "timestamp": "2027-01-01T21:00:00+00:00",
+   "aqi": 181
+  },
+  {
+   "timestamp": "2027-01-01T22:00:00+00:00",
+   "aqi": 182
+  },
+  {
+   "timestamp": "2027-01-01T23:00:00+00:00",
+   "aqi": 182
+  },
+  {
+   "timestamp": "2027-01-02T00:00:00+00:00",
+   "aqi": 183
+  },
+  {
+   "timestamp": "2027-01-02T01:00:00+00:00",
+   "aqi": 183
+  },
+  {
+   "timestamp": "2027-01-02T02:00:00+00:00",
+   "aqi": 183
+  },
+  {
+   "timestamp": "2027-01-02T03:00:00+00:00",
+   "aqi": 184
+  },
+  {
+   "timestamp": "2027-01-02T04:00:00+00:00",
+   "aqi": 184
+  },
+  {
+   "timestamp": "2027-01-02T05:00:00+00:00",
+   "aqi": 184
+  },
+  {
+   "timestamp": "2027-01-02T06:00:00+00:00",
+   "aqi": 184
+  },
+  {
+   "timestamp": "2027-01-02T07:00:00+00:00",
+   "aqi": 185
+  },
+  {
+   "timestamp": "2027-01-02T08:00:00+00:00",
+   "aqi": 185
   }
  ],
  "pollutant_history": {
   "pm2_5": [
-   75.3,
-   69.5,
-   68.0,
-   69.2,
-   72.5,
-   75.8,
-   77.4,
-   79.3,
-   81.5,
-   83.3,
-   85.8,
-   88.8,
-   91.7,
-   95.2,
-   98.0,
-   100.0,
-   103.4,
-   107.8,
-   108.5,
-   107.1,
-   107.9,
-   78.0,
-   74.1,
-   72.0,
+   71.9,
    71.2,
    72.8,
    74.1,
    76.7,
-   81.1,
+   81.0,
    85.9,
    89.0,
-   92.8,
+   92.7,
    96.2,
    98.4,
    101.2,
    104.4,
-   107.5,
-   111.2,
+   107.6,
+   111.3,
    114.5,
-   116.4,
-   119.9,
-   124.1,
-   125.0,
-   123.4,
-   122.0,
-   93.6,
-   89.0,
-   89.2
+   116.5,
+   120.4,
+   125.3,
+   126.3,
+   125.4,
+   126.8,
+   95.7,
+   91.0,
+   91.6,
+   94.7,
+   97.9,
+   100.5,
+   103.4,
+   108.0,
+   112.9,
+   115.6,
+   119.7,
+   124.5,
+   128.3,
+   132.0,
+   134.8,
+   135.4,
+   136.7,
+   137.6,
+   137.1,
+   137.5,
+   138.5,
+   137.1,
+   133.9,
+   131.3,
+   117.4,
+   114.9
   ],
   "pm10": [
-   193.6,
-   173.3,
-   166.1,
-   163.4,
-   164.6,
-   168.1,
-   169.9,
-   174.0,
-   179.4,
-   184.0,
-   188.7,
-   193.1,
-   195.6,
-   201.6,
-   208.5,
-   214.1,
-   221.6,
-   228.6,
-   229.9,
-   228.1,
-   228.5,
-   185.3,
-   171.8,
-   167.3,
+   167.2,
    167.0,
-   172.0,
-   179.0,
-   187.6,
-   196.0,
-   204.5,
+   171.8,
+   178.9,
+   187.5,
+   195.8,
+   204.3,
    211.0,
-   221.9,
-   231.0,
+   221.8,
+   230.7,
    235.4,
-   240.4,
+   240.1,
    244.8,
-   247.2,
+   247.3,
    253.3,
    262.1,
    269.1,
-   277.8,
-   284.9,
+   276.9,
+   282.3,
+   280.9,
+   282.3,
+   290.4,
+   262.9,
+   239.3,
+   237.1,
+   237.0,
+   234.3,
+   234.2,
+   235.4,
+   239.1,
+   244.3,
+   247.1,
+   253.6,
+   260.5,
+   265.4,
+   271.8,
+   278.1,
+   278.4,
+   279.9,
+   281.7,
+   281.4,
+   279.6,
+   279.0,
+   277.5,
+   278.5,
    286.5,
-   287.1,
-   292.0,
-   270.5,
-   244.5,
-   238.6
+   317.1,
+   325.1
   ],
   "no2": [
-   2.3,
-   2.3,
-   2.7,
-   3.3,
-   4.1,
-   4.8,
-   5.2,
-   5.7,
-   6.2,
-   6.5,
-   6.8,
-   7.3,
-   8.1,
-   8.8,
-   9.1,
-   9.3,
-   9.9,
-   11.0,
-   10.0,
-   7.3,
-   6.0,
-   1.8,
-   1.2,
    1.0,
    1.1,
    1.3,
@@ -3576,144 +3553,144 @@
    5.4,
    5.8,
    6.2,
-   6.5,
+   6.4,
    6.8,
    7.0,
    7.0,
    7.0,
    7.7,
-   9.2,
-   10.2,
-   9.2,
-   8.5,
-   3.0,
+   9.3,
+   9.8,
+   7.9,
+   7.1,
+   2.4,
+   1.7,
+   1.6,
+   1.9,
    2.3,
-   2.1
+   3.0,
+   3.7,
+   4.5,
+   5.5,
+   6.1,
+   7.0,
+   8.1,
+   8.7,
+   8.9,
+   8.8,
+   8.7,
+   8.7,
+   8.4,
+   8.1,
+   8.0,
+   8.4,
+   8.2,
+   6.9,
+   5.7,
+   2.8,
+   1.8
   ],
   "o3": [
-   116.3,
-   119.6,
-   119.5,
-   112.4,
-   101.0,
-   92.3,
-   84.1,
-   77.3,
-   71.3,
-   65.8,
-   60.2,
-   54.6,
-   49.1,
-   45.7,
-   44.2,
-   43.3,
-   40.8,
-   36.8,
-   36.2,
-   41.4,
-   56.7,
-   119.4,
-   126.8,
    129.8,
    130.7,
-   126.1,
-   121.5,
-   111.8,
-   99.2,
+   126.3,
+   121.2,
+   111.7,
+   99.0,
    89.2,
-   81.1,
-   76.8,
-   74.0,
-   72.6,
-   72.9,
-   72.9,
+   80.9,
+   76.7,
+   73.9,
+   72.4,
+   73.0,
+   73.0,
    71.7,
-   69.6,
-   65.6,
-   57.4,
-   50.2,
-   44.2,
-   40.4,
-   40.4,
-   47.0,
-   112.7,
-   121.7,
-   126.2
+   69.7,
+   65.9,
+   57.6,
+   50.1,
+   43.5,
+   39.9,
+   43.0,
+   56.9,
+   121.6,
+   130.8,
+   134.6,
+   136.1,
+   130.6,
+   124.7,
+   116.1,
+   105.7,
+   96.6,
+   87.5,
+   80.0,
+   73.4,
+   67.1,
+   60.8,
+   55.3,
+   50.0,
+   46.2,
+   43.9,
+   42.3,
+   40.2,
+   37.9,
+   36.8,
+   38.5,
+   46.7,
+   91.1,
+   103.7
   ],
   "co": [
-   483.9,
-   461.0,
-   459.0,
-   478.5,
-   516.4,
-   555.0,
-   577.2,
-   605.2,
-   632.2,
-   645.9,
-   663.2,
-   688.2,
-   717.0,
-   746.8,
-   765.7,
-   775.0,
-   803.0,
-   845.5,
-   861.4,
-   853.8,
-   834.4,
-   476.6,
-   428.7,
-   407.9,
+   408.9,
    400.5,
-   401.1,
-   403.9,
-   420.3,
-   454.0,
-   492.0,
-   516.2,
+   401.8,
+   404.6,
+   421.1,
+   455.1,
+   492.7,
+   517.3,
    544.9,
    573.9,
    589.9,
    610.4,
-   635.0,
-   664.2,
-   691.8,
-   710.6,
-   722.2,
-   756.3,
-   806.5,
-   835.0,
-   849.3,
-   854.7,
-   450.0,
-   381.8,
-   362.4
+   636.5,
+   665.7,
+   693.3,
+   712.1,
+   724.0,
+   760.9,
+   816.7,
+   850.6,
+   867.3,
+   870.6,
+   448.9,
+   383.6,
+   368.9,
+   374.4,
+   388.2,
+   404.9,
+   433.2,
+   479.1,
+   530.0,
+   567.4,
+   613.0,
+   657.6,
+   684.1,
+   703.1,
+   715.9,
+   720.0,
+   728.3,
+   733.3,
+   730.8,
+   742.1,
+   766.1,
+   775.8,
+   773.1,
+   759.3,
+   569.5,
+   515.3
   ],
   "so2": [
-   4.9,
-   5.4,
-   6.0,
-   6.2,
-   5.9,
-   5.4,
-   4.7,
-   4.0,
-   3.6,
-   3.2,
-   2.6,
-   2.2,
-   2.1,
-   2.2,
-   2.5,
-   2.8,
-   2.8,
-   2.4,
-   1.8,
-   1.7,
-   2.0,
-   8.7,
-   8.8,
    8.2,
    7.7,
    7.2,
@@ -3723,7 +3700,7 @@
    5.2,
    4.5,
    4.2,
-   4.2,
+   4.1,
    4.2,
    4.2,
    4.2,
@@ -3736,28 +3713,51 @@
    1.7,
    1.7,
    1.7,
-   4.2,
-   6.0,
-   6.9
+   5.1,
+   6.5,
+   6.9,
+   7.1,
+   7.1,
+   7.3,
+   7.5,
+   7.7,
+   7.8,
+   7.4,
+   7.3,
+   7.2,
+   6.9,
+   5.8,
+   4.6,
+   3.4,
+   2.5,
+   1.9,
+   1.5,
+   1.2,
+   1.1,
+   1.0,
+   1.0,
+   1.0,
+   1.4,
+   1.4
   ]
  },
  "models": {
   "day1": {
-   "source": "registry v121",
+   "source": "registry v122",
    "type": "delta",
    "r2": 0.9311662316322327,
    "rmse": 16.606769404043114,
    "mae": 8.218056678771973
   },
   "day2": {
-   "source": "registry v121",
+   "source": "registry v122",
    "type": "absolute",
    "r2": 0.7148239612579346,
    "rmse": 33.924089848812635,
    "mae": 22.733684539794922
   },
   "day3": {
-   "source": "registry v121",
+   "source": "registry v122",
    "type": "absolute",
    "r2": 0.6111236810684204,
    "rmse": 39.58535853508924,
